@@ -1,6 +1,6 @@
 # 🍴 Recipe Finder & Meal Planner
 
-- A responsive React app that lets users:
+A responsive React app that lets users:
 
 - Search recipes, cuisine, ingredients using Spoonacular API
 
@@ -10,7 +10,7 @@
 
 - Plan weekly meals (assign recipes to days)
 
-- Built with Vite, React, Tailwind CSS, and deployed using modern frontend practices.
+Built with Vite, React, Tailwind CSS, and deployed using modern frontend practices.
 
 ## 🚀 Live Demo
 
@@ -38,9 +38,11 @@ View deployed project: https://recipe-finder-meal-planner-909wtvw7j-mohd-kamran-
 #### ✅ Accessible and keyboard navigable modal
 
 ## 🎯 Screenshots
+<img width="2880" height="2484" alt="trending" src="https://github.com/user-attachments/assets/3b5836db-fc5f-440f-a0ab-592e5e2ee457" />
+<img width="2880" height="1894" alt="search" src="https://github.com/user-attachments/assets/f3a2d203-8eca-4aac-9902-d154992fd521" />
+<img width="2048" height="1680" alt="modal" src="https://github.com/user-attachments/assets/df28f5a1-d106-470f-b0dc-21276cfcde35" />
 <img width="2048" height="2176" alt="planner" src="https://github.com/user-attachments/assets/a8e8358c-b93a-456b-b7f1-e5a1bff86f0d" />
 <img width="2048" height="1680" alt="favorites" src="https://github.com/user-attachments/assets/c839f053-9b0c-44bd-8167-347af0c99cbd" />
-<img width="2048" height="1680" alt="modal" src="https://github.com/user-attachments/assets/df28f5a1-d106-470f-b0dc-21276cfcde35" />
 
 ## 📂 Tech Stack
 
